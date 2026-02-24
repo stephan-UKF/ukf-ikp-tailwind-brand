@@ -28,4 +28,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: brand-css
-          path: dist/brand.css
+          path: public/dist/brand.css

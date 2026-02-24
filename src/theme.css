@@ -1,24 +1,40 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary-50: oklch(0.98 0.01 255);
-  --color-primary-100: oklch(0.95 0.03 255);
-  --color-primary-200: oklch(0.9 0.06 255);
-  --color-primary-300: oklch(0.84 0.1 255);
-  --color-primary-400: oklch(0.75 0.13 255);
-  --color-primary-500: oklch(0.66 0.16 255);
-  --color-primary-600: oklch(0.58 0.14 255);
-  --color-primary-700: oklch(0.49 0.12 255);
-  --color-primary-800: oklch(0.4 0.09 255);
-  --color-primary-900: oklch(0.31 0.07 255);
-  --color-surface: oklch(0.99 0 0);
-  --color-surface-inverse: oklch(0.18 0 0);
-  --color-text: oklch(0.22 0.02 260);
-  --color-text-muted: oklch(0.45 0.02 260);
-  --color-border: oklch(0.9 0.01 255);
+  --color-primary-50: #eef5fb;
+  --color-primary-100: #d8e8f7;
+  --color-primary-200: #b2d1ef;
+  --color-primary-300: #82b4e3;
+  --color-primary-400: #4f95d5;
+  --color-primary-500: #1c75c0;
+  --color-primary-600: #005ea8;
+  --color-primary-700: #004b96;
+  --color-primary-800: #003e7c;
+  --color-primary-900: #003260;
+  --color-success-50: #edf9f1;
+  --color-success-100: #d5f0df;
+  --color-success-500: #1f8a4c;
+  --color-success-700: #15683a;
+  --color-warning-50: #fff8e8;
+  --color-warning-100: #ffefc6;
+  --color-warning-500: #c97a00;
+  --color-warning-700: #985800;
+  --color-danger-50: #fff1f2;
+  --color-danger-100: #ffdfe1;
+  --color-danger-500: #c62839;
+  --color-danger-700: #991b27;
+  --color-info-50: #eef7ff;
+  --color-info-100: #d7ebff;
+  --color-info-500: #0d63ad;
+  --color-info-700: #084f8b;
+  --color-surface: #ffffff;
+  --color-surface-inverse: #003260;
+  --color-text: #1b2a3a;
+  --color-text-muted: #5b6b7d;
+  --color-border: #d6dee8;
 
-  --font-sans: "Atkinson Hyperlegible Next", "Segoe UI", "Helvetica Neue", sans-serif;
-  --font-display: "Newsreader", Georgia, serif;
+  --font-sans: "Arial", "Helvetica Neue", Helvetica, sans-serif;
+  --font-display: "Arial", "Helvetica Neue", Helvetica, sans-serif;
 
   --radius-xs: 0.125rem;
   --radius-sm: 0.25rem;
@@ -38,7 +54,7 @@
 @layer base {
   :root {
     color: var(--color-text);
-    background-color: var(--color-surface);
+    background: linear-gradient(180deg, #f2f6fa 0%, #ffffff 220px);
     font-family: var(--font-sans);
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
@@ -55,15 +71,16 @@
   h3,
   h4 {
     font-family: var(--font-display);
-    letter-spacing: -0.01em;
+    letter-spacing: 0;
     color: var(--color-text);
     margin: 0 0 var(--spacing-md);
+    line-height: 1.2;
   }
 
   a {
-    color: var(--color-primary-600);
-    text-decoration-color: color-mix(in oklab, var(--color-primary-600) 55%, transparent);
-    text-underline-offset: 0.2em;
+    color: var(--color-primary-700);
+    text-decoration-color: color-mix(in srgb, var(--color-primary-700) 35%, transparent);
+    text-underline-offset: 0.16em;
   }
 
   * {

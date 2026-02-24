@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IKP Tailwind Brand Test</title>
+    <link rel="stylesheet" href="/dist/brand.css" />
+  </head>
+  <body class="bg-surface text-text">
+    <div class="h-2 w-full bg-primary-700"></div>
+    <header class="sticky top-0 z-50 border-b border-border bg-white/95 backdrop-blur">
+      <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-6 py-5">
+        <div>
+          <p class="text-xs uppercase tracking-wider text-text-muted">Universitaetsklinikum Freiburg</p>
+          <h1 class="mt-1 text-2xl font-semibold text-primary-700">IKP Tailwind Brand</h1>
+        </div>
+        <div class="flex items-center gap-6">
+          <nav class="hidden gap-6 text-sm md:flex">
+            <a href="#" class="no-underline hover:underline">Uniklinikum</a>
+            <a href="#" class="no-underline hover:underline">Behandlung</a>
+            <a href="#" class="no-underline hover:underline">Forschung</a>
+            <a href="#" class="no-underline hover:underline">Karriere</a>
+          </nav>
+          <a
+            href="https://www.uniklinik-freiburg.de/de.html"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Zur UKF Website"
+          >
+            <img
+              src="/assets/ukf-logo.jpg"
+              alt="Universitaetsklinikum Freiburg"
+              class="h-7 w-auto object-contain"
+            />
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-6xl px-6 py-10">
+      <section class="mb-10 rounded-lg border border-border bg-white p-7 shadow-sm">
+        <h2 class="text-3xl font-semibold text-primary-700">Wir ueberwinden Grenzen</h2>
+        <p class="mt-3 max-w-3xl text-text-muted">
+          Visuelle Annaeherung an den Stil von uniklinik-freiburg.de mit blauem Markenfokus,
+          klaren Kanten, heller Flaeche und sachlicher Typografie.
+        </p>
+      </section>
+
+      <section class="mb-10">
+        <h2 class="mb-4 text-2xl">Farben</h2>
+        <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+          <div class="rounded-md border border-border bg-primary-50 p-4">primary-50</div>
+          <div class="rounded-md border border-border bg-primary-200 p-4">primary-200</div>
+          <div class="rounded-md border border-border bg-primary-400 p-4 text-surface">primary-400</div>
+          <div class="rounded-md border border-border bg-primary-600 p-4 text-surface">primary-600</div>
+          <div class="rounded-md border border-border bg-primary-800 p-4 text-surface">primary-800</div>
+        </div>
+        <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-md border border-border bg-success-100 p-4 text-success-700">success</div>
+          <div class="rounded-md border border-border bg-warning-100 p-4 text-warning-700">warning</div>
+          <div class="rounded-md border border-border bg-danger-100 p-4 text-danger-700">danger</div>
+          <div class="rounded-md border border-border bg-info-100 p-4 text-info-700">info</div>
+        </div>
+        <div class="mt-4 flex flex-wrap gap-2 text-sm">
+          <span class="rounded-full bg-success-100 px-3 py-1 text-success-700">Erfolgreich</span>
+          <span class="rounded-full bg-warning-100 px-3 py-1 text-warning-700">Warnung</span>
+          <span class="rounded-full bg-danger-100 px-3 py-1 text-danger-700">Fehler</span>
+          <span class="rounded-full bg-info-100 px-3 py-1 text-info-700">Info</span>
+        </div>
+      </section>
+
+      <section class="mb-10 grid gap-6 lg:grid-cols-2">
+        <article class="rounded-lg border border-border bg-white p-6 shadow-sm">
+          <h3 class="text-xl">Buttons</h3>
+          <div class="mt-4 flex flex-wrap gap-3">
+            <button class="rounded-md bg-primary-600 px-4 py-2 text-surface transition hover:bg-primary-700">
+              Primary
+            </button>
+            <button class="rounded-md border border-border px-4 py-2 text-text transition hover:bg-primary-50">
+              Secondary
+            </button>
+            <button class="rounded-md px-4 py-2 text-primary-700 transition hover:bg-primary-50">
+              Ghost
+            </button>
+          </div>
+        </article>
+
+        <article class="rounded-lg border border-border bg-white p-6 shadow-sm">
+          <h3 class="text-xl">Form</h3>
+          <form class="mt-4 grid gap-3">
+            <label class="grid gap-1 text-sm">
+              Name
+              <input
+                class="rounded-md border border-border bg-surface px-3 py-2 outline-none ring-primary-300 focus:ring-2"
+                placeholder="Max Mustermann"
+              />
+            </label>
+            <label class="grid gap-1 text-sm">
+              Nachricht
+              <textarea
+                class="min-h-24 rounded-md border border-border bg-surface px-3 py-2 outline-none ring-primary-300 focus:ring-2"
+                placeholder="Kurze Nachricht..."
+              ></textarea>
+            </label>
+          </form>
+        </article>
+      </section>
+
+      <section class="mb-10">
+        <h2 class="mb-4 text-2xl">Cards</h2>
+        <div class="grid gap-4 md:grid-cols-3">
+          <article class="rounded-lg border border-border bg-white p-5 shadow-sm">
+            <p class="text-sm text-text-muted">Status</p>
+            <p class="mt-2 text-2xl font-semibold text-primary-700">Aktiv</p>
+          </article>
+          <article class="rounded-lg border border-border bg-white p-5 shadow-sm">
+            <p class="text-sm text-text-muted">Nutzer</p>
+            <p class="mt-2 text-2xl font-semibold">1,284</p>
+          </article>
+          <article class="rounded-lg border border-border bg-white p-5 shadow-sm">
+            <p class="text-sm text-text-muted">Erfolg</p>
+            <p class="mt-2 text-2xl font-semibold text-primary-600">98.4%</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="mb-10 rounded-lg border border-border bg-white p-6 shadow-sm">
+        <div class="mb-4 flex items-end justify-between">
+          <h2 class="text-2xl">Image Carousel</h2>
+          <p class="text-sm text-text-muted">Horizontales Scrollen mit Snap</p>
+        </div>
+        <div class="flex snap-x snap-mandatory gap-4 overflow-x-auto pb-3">
+          <article class="min-w-[80%] snap-start rounded-md border border-border bg-primary-50 p-4 md:min-w-[40%]">
+            <img
+              src="/assets/ukf-carousel-1.jpg"
+              alt="Klinikflur"
+              class="h-48 w-full rounded-md object-cover"
+            />
+            <h3 class="mt-3 text-lg">Station A</h3>
+            <p class="text-sm text-text-muted">Moderner Bereich fuer interdisziplinaere Versorgung.</p>
+          </article>
+          <article class="min-w-[80%] snap-start rounded-md border border-border bg-primary-50 p-4 md:min-w-[40%]">
+            <img
+              src="/assets/ukf-carousel-2.jpg"
+              alt="Behandlung"
+              class="h-48 w-full rounded-md object-cover"
+            />
+            <h3 class="mt-3 text-lg">Ambulanz</h3>
+            <p class="text-sm text-text-muted">Schnelle Diagnostik mit klaren Prozessen fuer Patient*innen.</p>
+          </article>
+          <article class="min-w-[80%] snap-start rounded-md border border-border bg-primary-50 p-4 md:min-w-[40%]">
+            <img
+              src="/assets/ukf-carousel-3.jpg"
+              alt="Labor"
+              class="h-48 w-full rounded-md object-cover"
+            />
+            <h3 class="mt-3 text-lg">Forschung</h3>
+            <p class="text-sm text-text-muted">Bruecke zwischen klinischer Praxis und wissenschaftlicher Entwicklung.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="mb-10 grid gap-6 lg:grid-cols-2">
+        <article class="rounded-lg border border-border bg-white p-6 shadow-sm">
+          <h2 class="mb-4 text-2xl">Listen</h2>
+          <h3 class="mb-2 text-lg">Leistungsbereiche</h3>
+          <ul class="mb-5 list-disc space-y-2 pl-5 text-text-muted">
+            <li>Interdisziplinaere Spezialsprechstunden</li>
+            <li>Digital gestuetzte klinische Prozesse</li>
+            <li>Forschungstransfer in die Patientenversorgung</li>
+            <li>Fort- und Weiterbildung</li>
+          </ul>
+          <h3 class="mb-2 text-lg">Onboarding</h3>
+          <ol class="list-decimal space-y-2 pl-5 text-text-muted">
+            <li>Termin buchen</li>
+            <li>Anamnese digital uebermitteln</li>
+            <li>Vor Ort anmelden</li>
+            <li>Behandlung starten</li>
+          </ol>
+        </article>
+
+        <article class="rounded-lg border border-border bg-white p-6 shadow-sm">
+          <h2 class="mb-4 text-2xl">Accordion</h2>
+          <div class="space-y-3">
+            <details class="rounded-md border border-border p-4 open:bg-primary-50">
+              <summary class="cursor-pointer font-semibold">Wie funktioniert die Terminvergabe?</summary>
+              <p class="mt-2 text-sm text-text-muted">
+                Termine koennen online oder telefonisch vereinbart werden. Dringliche Faelle werden priorisiert.
+              </p>
+            </details>
+            <details class="rounded-md border border-border p-4 open:bg-primary-50">
+              <summary class="cursor-pointer font-semibold">Welche Unterlagen werden benoetigt?</summary>
+              <p class="mt-2 text-sm text-text-muted">
+                Versicherungskarte, Ueberweisung (falls vorhanden), Vorbefunde und Medikamentenplan.
+              </p>
+            </details>
+            <details class="rounded-md border border-border p-4 open:bg-primary-50">
+              <summary class="cursor-pointer font-semibold">Wie erreiche ich die Station?</summary>
+              <p class="mt-2 text-sm text-text-muted">
+                Der Lageplan im Eingangsbereich und digitale Wegeleitung fuehren dich direkt zum Ziel.
+              </p>
+            </details>
+          </div>
+        </article>
+      </section>
+
+      <section class="mb-10 rounded-lg border border-border bg-white p-6 shadow-sm">
+        <h2 class="mb-4 text-2xl">Input Varianten</h2>
+        <div class="grid gap-6 lg:grid-cols-2">
+          <div class="grid gap-4">
+            <label class="grid gap-1 text-sm">
+              E-Mail
+              <input
+                type="email"
+                placeholder="name@beispiel.de"
+                class="rounded-md border border-border bg-surface px-3 py-2 outline-none ring-primary-300 focus:ring-2"
+              />
+            </label>
+
+            <label class="grid gap-1 text-sm">
+              Fachbereich
+              <select class="rounded-md border border-border bg-surface px-3 py-2 outline-none ring-primary-300 focus:ring-2">
+                <option>Bitte waehlen</option>
+                <option>Innere Medizin</option>
+                <option>Chirurgie</option>
+                <option>Radiologie</option>
+              </select>
+            </label>
+
+            <label class="grid gap-1 text-sm">
+              Upload
+              <input
+                type="file"
+                class="rounded-md border border-border bg-surface px-3 py-2 text-sm outline-none ring-primary-300 file:mr-3 file:rounded file:border-0 file:bg-primary-600 file:px-3 file:py-1.5 file:text-surface focus:ring-2"
+              />
+            </label>
+
+            <label class="grid gap-1 text-sm">
+              Prioritaet
+              <input type="range" min="0" max="100" value="60" class="accent-primary-700" />
+            </label>
+          </div>
+
+          <div class="grid gap-5">
+            <fieldset class="grid gap-2 rounded-md border border-border p-3">
+              <legend class="px-1 text-sm font-semibold">Checkboxen</legend>
+              <label class="inline-flex items-center gap-2 text-sm">
+                <input type="checkbox" checked class="h-4 w-4 accent-primary-700" />
+                Newsletter abonnieren
+              </label>
+              <label class="inline-flex items-center gap-2 text-sm">
+                <input type="checkbox" class="h-4 w-4 accent-success-500" />
+                Push-Benachrichtigungen aktivieren
+              </label>
+              <label class="inline-flex items-center gap-2 text-sm text-text-muted">
+                <input type="checkbox" disabled class="h-4 w-4" />
+                Deaktivierte Option
+              </label>
+            </fieldset>
+
+            <fieldset class="grid gap-2 rounded-md border border-border p-3">
+              <legend class="px-1 text-sm font-semibold">Radio Buttons</legend>
+              <label class="inline-flex items-center gap-2 text-sm">
+                <input type="radio" name="kontaktweg" checked class="h-4 w-4 accent-primary-700" />
+                E-Mail
+              </label>
+              <label class="inline-flex items-center gap-2 text-sm">
+                <input type="radio" name="kontaktweg" class="h-4 w-4 accent-primary-700" />
+                Telefon
+              </label>
+              <label class="inline-flex items-center gap-2 text-sm">
+                <input type="radio" name="kontaktweg" class="h-4 w-4 accent-primary-700" />
+                Brief
+              </label>
+            </fieldset>
+
+            <label class="inline-flex items-center justify-between rounded-md border border-border p-3">
+              <span class="text-sm">Schnellmodus</span>
+              <input type="checkbox" checked class="h-5 w-5 accent-primary-700" />
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-10 rounded-lg border border-border bg-white p-6 shadow-sm">
+        <h2 class="mb-4 text-2xl">Datenuebersicht</h2>
+        <div class="overflow-x-auto">
+          <table class="min-w-full border-collapse text-left text-sm">
+            <thead>
+              <tr class="border-b border-border bg-primary-50">
+                <th class="px-4 py-3 font-semibold">Bereich</th>
+                <th class="px-4 py-3 font-semibold">Status</th>
+                <th class="px-4 py-3 font-semibold">Auslastung</th>
+                <th class="px-4 py-3 font-semibold">Hinweis</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="border-b border-border">
+                <td class="px-4 py-3">Notaufnahme</td>
+                <td class="px-4 py-3 text-primary-700">Aktiv</td>
+                <td class="px-4 py-3">82%</td>
+                <td class="px-4 py-3 text-text-muted">Wartezeit moderat</td>
+              </tr>
+              <tr class="border-b border-border">
+                <td class="px-4 py-3">Radiologie</td>
+                <td class="px-4 py-3 text-primary-700">Aktiv</td>
+                <td class="px-4 py-3">68%</td>
+                <td class="px-4 py-3 text-text-muted">Neue Slots verfuegbar</td>
+              </tr>
+              <tr class="border-b border-border">
+                <td class="px-4 py-3">Intensiv</td>
+                <td class="px-4 py-3 text-primary-700">Beobachtung</td>
+                <td class="px-4 py-3">91%</td>
+                <td class="px-4 py-3 text-text-muted">Kontinuierliches Monitoring</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3">Labor</td>
+                <td class="px-4 py-3 text-primary-700">Aktiv</td>
+                <td class="px-4 py-3">74%</td>
+                <td class="px-4 py-3 text-text-muted">TAT im Zielbereich</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="mb-16 rounded-lg border border-border bg-white p-6 shadow-sm">
+        <h2 class="mb-4 text-2xl">Timeline</h2>
+        <div class="space-y-4 border-l-2 border-primary-200 pl-5">
+          <article>
+            <p class="text-xs uppercase tracking-wide text-text-muted">08:00</p>
+            <h3 class="text-lg">Visite gestartet</h3>
+            <p class="text-sm text-text-muted">Interdisziplinaeres Team stimmt die Behandlungsschritte ab.</p>
+          </article>
+          <article>
+            <p class="text-xs uppercase tracking-wide text-text-muted">10:30</p>
+            <h3 class="text-lg">Diagnostik abgeschlossen</h3>
+            <p class="text-sm text-text-muted">Bildgebung und Laborwerte stehen im System bereit.</p>
+          </article>
+          <article>
+            <p class="text-xs uppercase tracking-wide text-text-muted">13:00</p>
+            <h3 class="text-lg">Therapieentscheidung</h3>
+            <p class="text-sm text-text-muted">Konferenz mit allen Beteiligten inklusive Pflege und Beratung.</p>
+          </article>
+          <article>
+            <p class="text-xs uppercase tracking-wide text-text-muted">16:00</p>
+            <h3 class="text-lg">Patient*innen-Update</h3>
+            <p class="text-sm text-text-muted">Transparente Kommunikation der naechsten Schritte.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="mb-16">
+        <h2 class="mb-4 text-2xl">Layout mit Left-Side-Menu</h2>
+        <div class="grid gap-6 lg:grid-cols-[260px_1fr]">
+          <aside class="h-fit rounded-lg border border-border bg-white p-4 shadow-sm lg:sticky lg:top-24">
+            <h3 class="mb-3 text-lg">Navigation</h3>
+            <nav aria-label="Seitennavigation">
+              <ul class="space-y-1 text-sm">
+                <li>
+                  <a href="#" class="block rounded px-3 py-2 no-underline hover:bg-primary-50">Uebersicht</a>
+                </li>
+                <li>
+                  <a href="#" class="block rounded bg-primary-50 px-3 py-2 text-primary-700 no-underline">Behandlung</a>
+                </li>
+                <li>
+                  <a href="#" class="block rounded px-3 py-2 no-underline hover:bg-primary-50">Pflege</a>
+                </li>
+                <li>
+                  <a href="#" class="block rounded px-3 py-2 no-underline hover:bg-primary-50">Forschung</a>
+                </li>
+                <li>
+                  <a href="#" class="block rounded px-3 py-2 no-underline hover:bg-primary-50">Studium</a>
+                </li>
+                <li>
+                  <a href="#" class="block rounded px-3 py-2 no-underline hover:bg-primary-50">Karriere</a>
+                </li>
+                <li>
+                  <a href="#" class="block rounded px-3 py-2 no-underline hover:bg-primary-50">Kontakt</a>
+                </li>
+              </ul>
+            </nav>
+          </aside>
+
+          <article class="rounded-lg border border-border bg-white p-6 shadow-sm">
+            <h3 class="text-xl">Inhaltsbereich</h3>
+            <p class="mt-2 text-text-muted">
+              Dieses Beispiel zeigt ein klassisches Seitenlayout mit linker Bereichsnavigation und rechtem
+              Inhaltsbereich. Auf kleinen Displays steht das Menu ueber dem Content, auf grossen Displays
+              bleibt es beim Scrollen sticky.
+            </p>
+            <div class="mt-5 grid gap-4 md:grid-cols-2">
+              <div class="rounded-md border border-border bg-primary-50 p-4">
+                <h4 class="text-lg text-primary-700">Sprechstunden</h4>
+                <p class="mt-2 text-sm text-text-muted">
+                  Termine, Vorbereitung, Unterlagen und Ansprechpartner*innen.
+                </p>
+              </div>
+              <div class="rounded-md border border-border bg-primary-50 p-4">
+                <h4 class="text-lg text-primary-700">Patient*innenservice</h4>
+                <p class="mt-2 text-sm text-text-muted">
+                  Orientierung im Klinikum, Anreise, digitale Services und Nachsorge.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-border bg-primary-900 text-white">
+      <div class="mx-auto grid max-w-6xl gap-8 px-6 py-10 md:grid-cols-3">
+        <section>
+          <h2 class="mb-3 text-lg text-white">Universitaetsklinikum Freiburg</h2>
+          <p class="text-sm text-primary-100">
+            Beispiel-Footer fuer das Brand-Paket.
+            Kontakt- und Serviceinformationen koennen hier zentral eingebunden werden.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="mb-3 text-lg text-white">Kontakt</h2>
+          <ul class="space-y-1 text-sm text-primary-100">
+            <li>Telefon: +49 761 270-0</li>
+            <li>E-Mail: info@example.org</li>
+            <li>Adresse: Hugstetter Strasse 55, 79106 Freiburg</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 class="mb-3 text-lg text-white">Schnellzugriff</h2>
+          <ul class="space-y-1 text-sm">
+            <li><a href="#" class="text-primary-100 hover:text-white">Impressum</a></li>
+            <li><a href="#" class="text-primary-100 hover:text-white">Datenschutz</a></li>
+            <li><a href="#" class="text-primary-100 hover:text-white">Barrierefreiheit</a></li>
+            <li><a href="#" class="text-primary-100 hover:text-white">Kontaktformular</a></li>
+          </ul>
+        </section>
+      </div>
+      <div class="border-t border-primary-800">
+        <div class="mx-auto flex max-w-6xl flex-col gap-2 px-6 py-4 text-xs text-primary-200 md:flex-row md:items-center md:justify-between">
+          <p>&copy; 2026 Universitaetsklinikum Freiburg - Demo fuer @ukf/ikp-tailwind-brand</p>
+          <p>Stand: Februar 2026</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

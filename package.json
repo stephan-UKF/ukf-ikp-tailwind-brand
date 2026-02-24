@@ -19,8 +19,9 @@
     "access": "restricted"
   },
   "scripts": {
-    "dev": "tailwindcss -i ./src/index.css -o ./dist/brand.css --watch",
-    "build": "tailwindcss -i ./src/index.css -o ./dist/brand.css --minify",
+    "dev": "tailwindcss -i ./src/index.css -o ./public/dist/brand.css --watch",
+    "build": "tailwindcss -i ./src/index.css -o ./public/dist/brand.css --minify && tailwindcss -i ./src/index.css -o ./dist/brand.css --minify",
+    "preview": "npm run build && vite public",
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {

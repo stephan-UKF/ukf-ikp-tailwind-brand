@@ -26,20 +26,23 @@ Danach `src/main.css` wie ueblich in `main.ts`/`main.js` einbinden.
 Gebautes CSS einbinden:
 
 ```html
-<link rel="stylesheet" href="dist/brand.css" />
+<link rel="stylesheet" href="/dist/brand.css" />
 ```
 
-Typischerweise kopierst du dafuer `node_modules/@ukf/ikp-tailwind-brand/dist/brand.css` in deinen statischen Asset-Ordner.
+Bei diesem Repo liegt die gebaute Datei fuer den Webserver unter `public/dist/brand.css`.
+Das Package liefert zusaetzlich `dist/brand.css` fuer npm-Konsumenten.
 
 ## Scripts
 
 ```bash
 npm run dev
 npm run build
+npm run preview
 ```
 
 - `dev`: Watch-Build nach `dist/brand.css`
-- `build`: Minified Build nach `dist/brand.css`
+- `build`: Minified Build nach `public/dist/brand.css` und `dist/brand.css`
+- `preview`: Baut CSS und startet eine lokale Testseite unter Vite (Root `public/index.html`)
 
 ## Release (GitHub Packages)
 
