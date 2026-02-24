@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: oklch(0.98 0.01 255);
+  --color-primary-100: oklch(0.95 0.03 255);
+  --color-primary-200: oklch(0.9 0.06 255);
+  --color-primary-300: oklch(0.84 0.1 255);
+  --color-primary-400: oklch(0.75 0.13 255);
+  --color-primary-500: oklch(0.66 0.16 255);
+  --color-primary-600: oklch(0.58 0.14 255);
+  --color-primary-700: oklch(0.49 0.12 255);
+  --color-primary-800: oklch(0.4 0.09 255);
+  --color-primary-900: oklch(0.31 0.07 255);
+  --color-surface: oklch(0.99 0 0);
+  --color-surface-inverse: oklch(0.18 0 0);
+  --color-text: oklch(0.22 0.02 260);
+  --color-text-muted: oklch(0.45 0.02 260);
+  --color-border: oklch(0.9 0.01 255);
+
+  --font-sans: "Atkinson Hyperlegible Next", "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-display: "Newsreader", Georgia, serif;
+
+  --radius-xs: 0.125rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+
+  --spacing-2xs: 0.125rem;
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+}
+
+@layer base {
+  :root {
+    color: var(--color-text);
+    background-color: var(--color-surface);
+    font-family: var(--font-sans);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    min-height: 100vh;
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+    color: var(--color-text);
+    margin: 0 0 var(--spacing-md);
+  }
+
+  a {
+    color: var(--color-primary-600);
+    text-decoration-color: color-mix(in oklab, var(--color-primary-600) 55%, transparent);
+    text-underline-offset: 0.2em;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
